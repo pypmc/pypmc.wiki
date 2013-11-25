@@ -1,1 +1,1 @@
-Welcome to the pypmc wiki!
+This wiki targets developers of the pypmc package
