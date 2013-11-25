@@ -1,3 +1,11 @@
+## Adding a module
+Every new module should come along with unit tests, for module `foo.py` create `foo_test.py` and create tests in there; e.g., implement
+```python
+class TestFoo(unittest.TestCase):
+...
+```
+and run the tests using `nosetests`. Remember to create unit tests, so the tests should only test `foo`  and avoid implicit tests of other modules as much as possible.
+
 ### Documentation
 When adding a new module `foo`, remember to add a new page by creating a file `doc/foo.rst`
 
