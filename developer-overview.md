@@ -26,3 +26,9 @@ Contents:
 
    foo
 ```
+
+## Running tests for python 3
+install `python3` and all dependencies (explicitly for python3)
+install `nosetests3` (nose test runner for python3)
+
+run tests as for python 2 but use command `nosetests3`
