@@ -1,7 +1,7 @@
 ## code coverage
 Install the `coverage` package (`python-coverage` in ubuntu). Then do
-``nosetests --with-coverage --cover-html --cover-html-dir /tmp/cover ...``
-and point your webbrowser to `/tmp/cover/index.html` to see which exactly which lines of the code have not been run in the tests.
+``nosetests --with-coverage --cover-package=pypmc --cover-html --cover-html-dir /tmp/cover ...``
+and point your webbrowser to `/tmp/cover/index.html`. Click on a file name to see exactly which lines of the pypmc code have not been run in the tests.
 
 
 ## Running tests for python 3
