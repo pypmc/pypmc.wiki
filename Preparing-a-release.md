@@ -39,4 +39,4 @@ upload html documentation
 
 1. after building and inspecting the docs, go to `doc/_build/html` and zip all files. Make sure `index.html` is **not** in a subdirectory but at top level
 1. login to https://pypi.python.org/pypi?%3Aaction=pkg_edit&name=pypmc
-1. upload the zipped documentation, check that it renders fine
+1. upload the zipped documentation, check that it renders fine. Links for hires png's in the examples section don't work.
