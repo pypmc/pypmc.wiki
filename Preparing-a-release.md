@@ -31,3 +31,5 @@ index-servers =
 username: FredRos
 password: ***
 ```
+
+where `username` refer to a `pypi` account
