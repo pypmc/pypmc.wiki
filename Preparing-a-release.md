@@ -18,4 +18,4 @@ documentation
 upload
 ======
 
-Follow https://packaging.python.org/en/latest/distributing.html#uploading-your-project-to-pypi
+Follow https://packaging.python.org/en/latest/distributing.html#uploading-your-project-to-pypi using twine. Sign the tar ball. Make sure only the tarball and the `.asc` file are in `dist` before running `twine upload dist/*`
