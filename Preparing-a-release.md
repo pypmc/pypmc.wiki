@@ -12,3 +12,4 @@ documentation
 1. if new functions were added, are they in the reference guide? User guide?
 1. Do example outputs in doc look nice?
 1. is the math properly rendered?
+1. current year in `conf.py`
