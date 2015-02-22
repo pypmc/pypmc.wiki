@@ -15,8 +15,8 @@ documentation
 1. is the math properly rendered?
 1. current year in `conf.py`
 
-upload
-======
+upload code
+===========
 
 1. Follow https://packaging.python.org/en/latest/distributing.html#uploading-your-project-to-pypi using twine.
 1. Sign the tar ball.
@@ -32,4 +32,8 @@ username: FredRos
 password: ***
 ```
 
-where `username` refer to a `pypi` account
+where `username` refer to a `pypi` account, see https://docs.python.org/2/distutils/packageindex.html#pypirc
+
+upload html documentation
+=========================
+
