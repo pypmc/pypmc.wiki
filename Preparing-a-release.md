@@ -21,7 +21,7 @@ upload code
 Based on https://packaging.python.org/en/latest/distributing.html#uploading-your-project-to-pypi, do
 
 1. Sign the tar ball `cd dist/ && gpg --detach-sign -a pypmc-1.1.tar.gz`
-1 Make sure only the tarball and the `.asc` file are in `dist` directory, then `twine upload *`
+1. Make sure only the tarball and the `.asc` file are in `dist` directory, then `twine upload *`
 1. If you run into `KeyError: "Missing 'pypmc' section from the configuration file"`, pay attention to this issue https://github.com/pypa/twine/issues/50 and create a `~/.pypirc` file that looks like this
 ```
 [distutils]
