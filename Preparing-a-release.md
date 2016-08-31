@@ -8,7 +8,7 @@ documentation
 =============
 
 1. synchronize `README.md` and `doc/abstract.txt`
-1. go to `doc`, `make clean`, `make html` check for warnings, builpypmc-1.1.tar.gz.ascd errors
+1. go to `doc`, `make clean`, `make html` chedist/ck for warnings, builpypmc-1.1.tar.gz.ascd errors
 1. all examples listed in the sphinx-build examples section?
 1. if new functions were added, are they in the reference guide? User guide?
 1. Do example outputs in doc look nice?
@@ -25,8 +25,7 @@ Based on https://packaging.python.org/en/latest/distributing.html#uploading-your
 1. If you run into `KeyError: "Missing 'pypmc' section from the configuration file"`, pay attention to this issue https://github.com/pypa/twine/issues/50 and create a `~/.pypirc` file that looks like this
 ```
 [distutils]
-index-servers =
-    pypi
+index-servers = pypi
 
 [pypi]
 username: FredRos
