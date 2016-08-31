@@ -45,3 +45,8 @@ github release
 ==============
 
 add a new release, github automatically adds the tag, attach the tarball uploaded to pypi
+
+zenodo
+======
+
+It automatically creates a new doi for a new release on github and the `Readme.md` automatically retrieves the latest badge. Cool!
