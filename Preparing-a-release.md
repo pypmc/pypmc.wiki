@@ -8,7 +8,7 @@ documentation
 =============
 
 1. synchronize `README.md` and `doc/abstract.txt`
-1. go to `doc`, `make clean`, `make html` check for warnings, build errors
+1. go to `doc`, `make clean`, `make html` check for warnings, builpypmc-1.1.tar.gz.ascd errors
 1. all examples listed in the sphinx-build examples section?
 1. if new functions were added, are they in the reference guide? User guide?
 1. Do example outputs in doc look nice?
@@ -18,9 +18,9 @@ documentation
 upload code
 ===========
 
-1. Follow https://packaging.python.org/en/latest/distributing.html#uploading-your-project-to-pypi using twine.
-1. Sign the tar ball.
-1 Make sure only the tarball and the `.asc` file are in `dist` directory `twine upload dist/*`
+Based on https://packaging.python.org/en/latest/distributing.html#uploading-your-project-to-pypi, do
+1. Sign the tar ball `cd dist/ && gpg --detach-sign -a pypmc-1.1.tar.gz`
+1 Make sure only the tarball and the `.asc` file are in `dist` directory, then `twine upload *`
 1. If you run into `KeyError: "Missing 'pypmc' section from the configuration file"`, pay attention to this issue https://github.com/pypa/twine/issues/50 and create a `~/.pypirc` file that looks like this
 ```
 [distutils]
