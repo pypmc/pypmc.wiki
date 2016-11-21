@@ -8,10 +8,10 @@ documentation
 =============
 
 1. synchronize `README.md` and `doc/abstract.txt`
-1. go to `doc`, `make clean`, `make html` chedist/ck for warnings, builpypmc-1.1.tar.gz.ascd errors
+1. go to `doc`, `make clean`, `make html` check for warnings, build errors
 1. all examples listed in the sphinx-build examples section?
 1. if new functions were added, are they in the reference guide? User guide?
-1. Do example outputs in doc look nice?
+1. Do example outputs in doc look nice? Is the font not too large to cause overlap?
 1. is the math properly rendered?
 1. current year in `conf.py`
 
@@ -37,9 +37,8 @@ where `username` refer to a `pypi` account, see https://docs.python.org/2/distut
 upload html documentation
 =========================
 
-1. after building and inspecting the docs, go to `doc/_build/html` and zip all files `zip pypmc-1.1.zip *`. Make sure `index.html` is **not** in a subdirectory but at top level
-1. login to https://pypi.python.org/pypi?%3Aaction=pkg_edit&name=pypmc
-1. upload the zipped documentation, check that it renders fine. Links for hires png's in the examples section don't work.
+1. after building and inspecting the docs, go to `doc/` and tar all files together `tar -cjf build.tar.bz _build/`.
+1. upload the zipped documentation to the mpp directory, and unpack there. Check that it renders fine. Links for hires png's in the examples section should work.
 
 github release
 ==============
