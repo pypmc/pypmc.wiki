@@ -1,3 +1,8 @@
+bump version
+===========
+
+in `pypmc/_version.py`, update the version number and commit
+
 unit tests
 ===========
 
