@@ -34,12 +34,6 @@ password: ***
 
 where `username` refer to a `pypi` account, see https://docs.python.org/2/distutils/packageindex.html#pypirc
 
-upload html documentation
-=========================
-
-1. after building and inspecting the docs, go to `doc/` and tar all files together `tar -cjf build.tar.bz _build/`.
-1. upload the zipped documentation to the mpp directory, and unpack there. Check that it renders fine. Links for hires png's in the examples section should work.
-
 github release
 ==============
 
