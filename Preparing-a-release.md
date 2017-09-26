@@ -1,7 +1,7 @@
 unit tests
 ===========
 
-1. Turn on all cython checks in ``setup.py`` 
+1. Turn on all cython checks in ``setup.py`` `compiler_directives`
 1. run ``make distcheck``. If it fails for some `tar` error, try removing `dist/`.
 
 documentation
