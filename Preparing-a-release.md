@@ -1,7 +1,7 @@
 bump version
 ===========
 
-in `pypmc/_version.py`, update the version number and commit
+in `pypmc/_version.py`, update the version number and commit and push so the checks are run on travis and the docs are pushed to `github.io`
 
 unit tests
 ===========
