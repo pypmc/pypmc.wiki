@@ -1,8 +1,31 @@
+unit tests locally
+===========
+
+1. Turn on all cython checks in ``setup.py`` `compiler_directives`
+1. run ``make distcheck``. If it fails for some `tar` error, try removing `dist/` that has old releases.
+1. The examples are run and require `pypmc` to be installed for both python2 and python3
+
+documentation
+=============
+
+1. synchronize `README.md` and `doc/abstract.txt`
+1. go to `doc`, `make clean`, `make html` check for warnings, build errors
+
+Check docs on github.io
+
+1. all examples listed in the sphinx-build examples section?
+1. if new functions were added, are they in the reference guide? User guide?
+1. Do example outputs in doc look nice? Is the font not too large to cause overlap?
+1. is the math properly rendered?
+1. current year in `conf.py`
 
 bump version
 ===========
 
-in `pypmc/_version.py`, update the version number and commit and push so the checks are run on travis and the docs are pushed to `github.io`
+bump version
+===========
+
+Only if tests and docs are fine, go to `pypmc/_version.py`, update the version number and commit and push so the checks are run on travis and the docs are pushed to `github.io`. Wait 5 min, do a final check of the docs.
 
 upload code
 ===========
@@ -33,25 +56,6 @@ zenodo
 
 It automatically creates a new doi for a new release on github and the `Readme.md` automatically retrieves the latest badge. Cool!
 
-unit tests locally
-===========
 
-1. Turn on all cython checks in ``setup.py`` `compiler_directives`
-1. run ``make distcheck``. If it fails for some `tar` error, try removing `dist/` that has old releases.
-1. The examples are run and require `pypmc` to be installed for both python2 and python3
-
-documentation
-=============
-
-1. synchronize `README.md` and `doc/abstract.txt`
-1. go to `doc`, `make clean`, `make html` check for warnings, build errors
-
-Check docs on github.io
-
-1. all examples listed in the sphinx-build examples section?
-1. if new functions were added, are they in the reference guide? User guide?
-1. Do example outputs in doc look nice? Is the font not too large to cause overlap?
-1. is the math properly rendered?
-1. current year in `conf.py`
 
 
