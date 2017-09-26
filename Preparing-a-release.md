@@ -1,8 +1,3 @@
-bump version
-===========
-
-in `pypmc/_version.py`, update the version number and commit and push so the checks are run on travis and the docs are pushed to `github.io`
-
 unit tests
 ===========
 
@@ -19,6 +14,11 @@ documentation
 1. Do example outputs in doc look nice? Is the font not too large to cause overlap?
 1. is the math properly rendered?
 1. current year in `conf.py`
+
+bump version
+===========
+
+in `pypmc/_version.py`, update the version number and commit and push so the checks are run on travis and the docs are pushed to `github.io`
 
 upload code
 ===========
