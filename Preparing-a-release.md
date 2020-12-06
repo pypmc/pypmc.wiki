@@ -24,6 +24,11 @@ bump version
 
 Only if tests and docs are fine, go to `pypmc/_version.py`, update the version number and commit and push so the checks are run on travis and the docs are pushed to `github.io`. Wait 5 min, do a final check of the docs.
 
+build source distribution
+========
+
+    python3 setup.py sdist
+
 upload code manually
 ===========
 **This is now done automatically from travis with a new github release tag**
